@@ -1,0 +1,89 @@
+.title1{
+    background-color: #303F9F;
+    color: white;
+    width: 145px;height: 47px;
+    border: #303F9F 2px solid ;border-radius:30px;
+   
+    
+}
+   .div1{
+    background-color: #303F9F;
+    margin: auto;width: 100px;
+   }
+  .div2{
+    background-color: #303F9F;
+    margin: auto;width: 90px;
+  }
+.title2{
+     background-color: #303F9F;
+    color: white;
+     border: #303F9F 2px solid ;border-radius: 15px;
+     width: 100px;
+}
+.div3{
+    background-color: #303F9F;
+     border: #303F9F 2px solid;border-radius: 15xp;
+}
+.p1{
+    color: white;
+}
+.ul1{
+    color: white;
+}
+.div4{
+    margin: auto;width:  400px;border: #303F9F 5px solid;
+height: 250px;
+    
+}
+.title3:hover{
+    background-color: #303F9F;color: white;
+}  
+.li1:hover{
+    background-color: #303F9F;color: white;
+}
+.li2:hover{
+    background-color: #303F9F;color: white;
+}
+.li3:hover{
+    background-color: #303F9F;color: white;
+}
+.p2:hover{
+    background-color: #303F9F;color: white;
+}
+.div5{
+    margin: auto;
+    background-color: #303F9F;color: white;
+    border: 150xp solid white;border-radius: 10px;
+    
+}
+.title4{
+    text-align: center;
+}
+.input1{
+    margin-left: 520px;
+    
+}
+.input3{
+    margin-left: 520px;
+    margin-top: 10;
+}
+.input5{
+     margin-left:5px;
+}
+.label1{
+     margin-left: 540px;
+}
+.select1{
+     margin-left: 600px;
+}
+.button1{
+    margin-left: 600px;
+    width: 100px;
+}
+.button1:hover{background-color: #303F9F;color: aqua;
+
+}
+.div6{
+    border: 2px solid gray;
+    margin: auto;width: 1200px;
+}
